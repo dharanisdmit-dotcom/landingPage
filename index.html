@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NexusAI — Intelligent automation platform that transforms your workflow with cutting-edge artificial intelligence." />
+  <title>NexusAI — Intelligent Automation Platform</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========================
+       Header / Navigation
+       ======================== -->
+  <header class="header" id="header">
+    <div class="container">
+      <nav class="nav">
+        <!-- Logo -->
+        <a href="#" class="nav__logo" id="logo">
+          <span class="logo-icon">⚡</span>
+          NexusAI
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <ul class="nav__links" id="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#footer">Contact</a></li>
+        </ul>
+
+        <!-- Desktop CTA -->
+        <div class="nav__cta">
+          <a href="#" class="btn btn-outline" id="btn-login">Log In</a>
+          <a href="#" class="btn btn-primary" id="btn-signup">Get Started</a>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#features" class="mobile-menu__link">Features</a>
+    <a href="#about" class="mobile-menu__link">About</a>
+    <a href="#footer" class="mobile-menu__link">Contact</a>
+    <a href="#" class="btn btn-primary" id="mobile-cta">Get Started</a>
+  </div>
+
+  <!-- ========================
+       Hero Section
+       ======================== -->
+  <section class="hero" id="hero">
+    <!-- Animated background orbs -->
+    <div class="hero__orb hero__orb--1"></div>
+    <div class="hero__orb hero__orb--2"></div>
+    <div class="hero__orb hero__orb--3"></div>
+
+    <div class="container">
+      <div class="hero__content">
+        <!-- Badge -->
+        <span class="hero__badge" id="hero-badge">🚀 Now in Public Beta</span>
+
+        <!-- Heading -->
+        <h1 class="hero__title" id="hero-title">
+          Build Smarter with<br />
+          <span class="gradient-text">AI-Powered</span> Automation
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="hero__subtitle" id="hero-subtitle">
+          NexusAI streamlines your workflows, automates repetitive tasks,
+          and gives your team super-human productivity — all in one elegant platform.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="hero__actions" id="hero-actions">
+          <a href="#" class="btn btn-primary" id="hero-cta-primary">
+            Start Free Trial →
+          </a>
+          <a href="#features" class="btn btn-outline" id="hero-cta-secondary">
+            Explore Features
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       Features Section
+       ======================== -->
+  <section class="section" id="features">
+    <div class="container">
+      <!-- Section Header -->
+      <div class="section__header reveal">
+        <span class="section__label">Features</span>
+        <h2 class="section__title">Everything you need to accelerate</h2>
+        <p class="section__desc">
+          Powerful tools designed to supercharge your workflow from idea to production.
+        </p>
+      </div>
+
+      <!-- Features Grid -->
+      <div class="features__grid">
+        <!-- Card 1 -->
+        <div class="feature-card reveal" id="feature-1">
+          <div class="feature-card__icon feature-card__icon--purple">🧠</div>
+          <h3 class="feature-card__title">Smart Automation</h3>
+          <p class="feature-card__desc">
+            Automate complex workflows with AI that learns and adapts to your unique processes over time.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="feature-card reveal" id="feature-2">
+          <div class="feature-card__icon feature-card__icon--cyan">📊</div>
+          <h3 class="feature-card__title">Real-Time Analytics</h3>
+          <p class="feature-card__desc">
+            Get instant insights with live dashboards that track every metric that matters to your team.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="feature-card reveal" id="feature-3">
+          <div class="feature-card__icon feature-card__icon--pink">🔒</div>
+          <h3 class="feature-card__title">Enterprise Security</h3>
+          <p class="feature-card__desc">
+            Bank-grade encryption and compliance standards keep your data safe and your auditors happy.
+          </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="feature-card reveal" id="feature-4">
+          <div class="feature-card__icon feature-card__icon--cyan">🔗</div>
+          <h3 class="feature-card__title">Seamless Integrations</h3>
+          <p class="feature-card__desc">
+            Connect to 200+ tools you already use — from Slack and Jira to Salesforce and GitHub.
+          </p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="feature-card reveal" id="feature-5">
+          <div class="feature-card__icon feature-card__icon--purple">⚡</div>
+          <h3 class="feature-card__title">Lightning Fast</h3>
+          <p class="feature-card__desc">
+            Built on a globally distributed edge network for sub-100ms response times, everywhere.
+          </p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="feature-card reveal" id="feature-6">
+          <div class="feature-card__icon feature-card__icon--pink">🤝</div>
+          <h3 class="feature-card__title">Team Collaboration</h3>
+          <p class="feature-card__desc">
+            Work together in real-time with shared workspaces, comments, and version history.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       About Section
+       ======================== -->
+  <section class="section" id="about" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="about__wrapper">
+        <!-- Text Content -->
+        <div class="about__content reveal">
+          <span class="section__label">About NexusAI</span>
+          <h2 class="section__title">We believe work should<br />feel effortless</h2>
+          <p class="about__text">
+            Founded in 2024, NexusAI was born from a simple idea: teams spend too much time
+            on tasks machines could handle. Our platform combines cutting-edge language models
+            with an intuitive interface so you can focus on what truly matters — creativity,
+            strategy, and growth.
+          </p>
+
+          <!-- Stats -->
+          <div class="about__stats">
+            <div class="about__stat">
+              <div class="about__stat-number">10K+</div>
+              <div class="about__stat-label">Active Teams</div>
+            </div>
+            <div class="about__stat">
+              <div class="about__stat-number">99.9%</div>
+              <div class="about__stat-label">Uptime SLA</div>
+            </div>
+            <div class="about__stat">
+              <div class="about__stat-number">50M+</div>
+              <div class="about__stat-label">Tasks Automated</div>
+            </div>
+          </div>
+
+          <a href="#" class="btn btn-primary" id="about-cta">Learn Our Story →</a>
+        </div>
+
+        <!-- Image -->
+        <div class="about__image reveal">
+          <div class="about__image-glow"></div>
+          <img
+            src="about-illustration.png"
+            alt="NexusAI team collaboration illustration"
+            id="about-img"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       Footer
+       ======================== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <!-- Brand Column -->
+        <div class="footer__brand">
+          <a href="#" class="nav__logo">
+            <span class="logo-icon">⚡</span> NexusAI
+          </a>
+          <p class="footer__brand-desc">
+            Empowering teams worldwide with intelligent automation that just works.
+          </p>
+          <div class="footer__socials">
+            <a href="#" class="footer__social-link" id="social-twitter" aria-label="Twitter">𝕏</a>
+            <a href="#" class="footer__social-link" id="social-linkedin" aria-label="LinkedIn">in</a>
+            <a href="#" class="footer__social-link" id="social-github" aria-label="GitHub">⌨</a>
+            <a href="#" class="footer__social-link" id="social-youtube" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+
+        <!-- Product Links -->
+        <div class="footer__col">
+          <h4 class="footer__heading">Product</h4>
+          <ul class="footer__links">
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">Changelog</a></li>
+          </ul>
+        </div>
+
+        <!-- Company Links -->
+        <div class="footer__col">
+          <h4 class="footer__heading">Company</h4>
+          <ul class="footer__links">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Links -->
+        <div class="footer__col">
+          <h4 class="footer__heading">Support</h4>
+          <ul class="footer__links">
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Status</a></li>
+            <li><a href="mailto:hello@nexusai.com">hello@nexusai.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer__bottom">
+        <span>&copy; 2026 NexusAI. All rights reserved.</span>
+        <span>
+          <a href="#">Privacy Policy</a> &middot; <a href="#">Terms of Service</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
